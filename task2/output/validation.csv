@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,79 groups; net sales 699180.0; gross profit 244662.88; 483 transactions; 39 returned; 1 N/A margin,79 groups; net sales 699180.0; gross profit 244662.88; 483 transactions; 39 returned; 1 N/A margin,PASS,Cells 6-9 output; matches Task 1 revenue 699180
+T02,Missing or empty input,Clear error for an empty table and for a missing file; no analysis produced,empty table: ValueError 'Input has no rows - nothing to analyze' | missing file: FileNotFoundError,PASS,Error messages shown in notebook
+T03,Constraint violation,"Synthetic input with an invalid date, a missing unit_price and returned=2 is rejected with an error naming all three problems","ValueError: Input is not clean: invalid date, missing unit_price, returned not 0 or 1",PASS,Synthetic test table ORD-9001 to ORD-9003 (labelled synthetic)
